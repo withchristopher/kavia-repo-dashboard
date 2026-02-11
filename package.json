@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "axios": "^1.13.2",
+    "axios": "^1.13.5",
     "chartjs-node-canvas": "^5.0.0",
     "html-pdf-node": "^1.0.8",
     "markdown-pdf": "^11.0.0",
